@@ -46,7 +46,7 @@ The lens distortion messes with the whole screen. (e.g that's why the border exi
 Clicking off the 'UIMask' shaders will remove the edge shimmer and show the ui how it would otherwise. 
 
 - Why the sharpening and flashlight shaders?  
-The spotlight and sharpening are more a personal taste thing but it absolutely helps the visual clarity.
+The spotlight and sharpening are for visual clarity. PoE has a soft image quality with high-detail textures which can be a big driver of eye strain and by extension migraines.
 
 >References
 Stoffregen, T. A., & Smart, L. J., Jr. (1998). Postural instability precedes motion sickness. Brain Research Bulletin, 47(5), 437–448. https://doi.org/10.1016/s0361-9230(98)00102-6
