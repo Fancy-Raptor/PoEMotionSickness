@@ -27,7 +27,9 @@ Overlay
 ## Things to know / troubleshooting: 
 
 - Why does it look like that?
-A big driver of motion sickness is the pitch of the camera and how it affects the grounding of the player character. If the camera is tilted too heavily it can cause players who are susceptible to migraines or motion sickness to feel off balance or sick. This is a common problem in the genre currently (PoE, Last Epoch, Diablo 4) which is fully sidestepped by games with a more relaxed camera pitch (Titan Quest 2, Diablo III). I've included a BFA-worthy piece to better explain what this means.
+A big driver of motion sickness is the intersection of camera distance/camera pitch and how it affects the grounding of the player character. If the camera is tilted too heavily it can cause players who are susceptible to migraines or motion sickness to feel off balance or sick. This is a common problem in the genre currently (PoE, Last Epoch, Diablo 4) which is fully sidestepped by games with a more relaxed camera pitch (Titan Quest 2, Diablo III) and more distant camera.
+
+I've included a BFA-worthy piece to better explain what this means.
 <img width="1481" height="362" alt="image" src="https://github.com/user-attachments/assets/c62583d3-e5a4-4912-89c5-2151248d81e3" />
 
 - Why is my border not aligned?   
