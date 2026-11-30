@@ -3,7 +3,7 @@
 # PoE Motion Sickness Reshade preset
 
 ### Why does it look like that?
-A big driver of motion sickness is the intersection of camera distance/camera pitch and how it affects the grounding of the player character. If the camera is tilted too heavily it can cause players who are susceptible to migraines or motion sickness to feel off balance or sick. This is a common problem in the genre currently (PoE, Last Epoch, Diablo 4) which is fully sidestepped by games with a more relaxed camera pitch (Titan Quest 2, Diablo III) and more distant camera.
+A big driver of Visually Induced Motion Sickness (VIMS) is the intersection of camera distance/camera pitch and how it affects the grounding of the player character. Visual environments that make it harder to maintain a stable sense of spatial balance or orientation are strongly associated with motion sickness `(Stoffregen & Smart, 1998)`. I try to explain it as toys placed on a table. If the toys are tilted to the extent they should be falling off the surface it creates a visual inconsistency. This is a common problem in the genre currently (PoE, Last Epoch, Diablo 4) which is fully sidestepped by games with a more relaxed camera pitch (Titan Quest 2, Diablo III) and more distant camera.
 
 I've included a BFA-worthy piece to better explain what this means.
 <img width="1481" height="362" alt="image" src="https://github.com/user-attachments/assets/c62583d3-e5a4-4912-89c5-2151248d81e3" />
@@ -47,3 +47,7 @@ Clicking off the 'UIMask' shaders will remove the edge shimmer and show the ui h
 
 - Why the sharpening and flashlight shaders?  
 The spotlight and sharpening are more a personal taste thing but it absolutely helps the visual clarity.
+
+>References
+Stoffregen, T. A., & Smart, L. J., Jr. (1998). Postural instability precedes motion sickness. Brain Research Bulletin, 47(5), 437–448. https://doi.org/10.1016/s0361-9230(98)00102-6
+Cited by: 575
