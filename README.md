@@ -3,7 +3,7 @@
 # PoE Motion Sickness Reshade preset
 
 ### Why does it look like that?
-A big driver of Visually Induced Motion Sickness (VIMS) is the intersection of camera distance/camera pitch and how it affects the grounding of the player character. Visual environments that make it harder to maintain a stable sense of spatial balance or orientation are strongly associated with motion sickness `(Stoffregen & Smart, 1998)`. I try to explain it as toys placed on a table. If the toys are tilted to the extent they should be falling off the surface it creates a visual inconsistency. This is a common problem in the genre currently (PoE, Last Epoch, Diablo 4) which is fully sidestepped by games with a more relaxed camera pitch (Titan Quest 2, Diablo III) and more distant camera.
+A big driver of Visually Induced Motion Sickness (VIMS) is the intersection of camera distance/camera pitch and how it affects the grounding of the player character. Visual environments that make it harder to maintain a stable sense of spatial balance or orientation are strongly associated with motion sickness `(Stoffregen & Smart, 1998)`. This gets amplified by games where the ground plane is angled and the horizon isn't visible. I try to explain it as toys placed on a table. If the toys are tilted to the extent they should be falling off the surface it creates a visual inconsistency. This is a common problem in the genre currently (PoE, Last Epoch, Diablo 4) which is fully sidestepped by games with a more relaxed camera pitch (Titan Quest 2, Diablo III) and more distant camera.
 
 I've included a BFA-worthy piece to better explain what this means.
 <img width="1481" height="362" alt="image" src="https://github.com/user-attachments/assets/c62583d3-e5a4-4912-89c5-2151248d81e3" />
